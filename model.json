@@ -1,0 +1,34 @@
+{
+  "n": 3,
+  "laplace_k": 1.0,
+  "context_counts": {
+    "ghjgui": {
+      "bjg": 1
+    }
+  },
+  "unigram_counts": {
+    "ghjgui": 1,
+    "bjg": 1
+  },
+  "vocab": [
+    "2",
+    "44",
+    "bjg",
+    "bvvhcv",
+    "ghjgui"
+  ],
+  "total_unigrams": 2,
+  "user_dict": {
+    "global_boosts": {
+      "2": 7.0
+    },
+    "context_boosts": {
+      "55": {
+        "44": 55.0
+      },
+      "adrdte": {
+        "bvvhcv": 4.9
+      }
+    }
+  }
+}
